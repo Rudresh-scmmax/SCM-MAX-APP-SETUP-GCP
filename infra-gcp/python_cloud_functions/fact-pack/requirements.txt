@@ -1,0 +1,7 @@
+python-docx
+python-pptx
+langchain_google_genai
+boto3
+psycopg2-binary>=2.9.9
+pytesseract
+pillow

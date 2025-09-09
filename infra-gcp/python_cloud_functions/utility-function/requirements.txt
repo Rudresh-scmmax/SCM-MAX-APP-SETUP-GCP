@@ -1,0 +1,5 @@
+google-generativeai
+psycopg2-binary>=2.9.9
+numpy<2.0.0
+pandas
+langchain_google_genai
